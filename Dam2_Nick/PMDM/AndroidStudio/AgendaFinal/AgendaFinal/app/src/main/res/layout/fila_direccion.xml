@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UNA FILA de dirección del formulario: calle, ciudad, c. postal, etiqueta y botón X. -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="8dp">
+
+    <!-- Línea 1: calle + botón X -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etCalle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:autofillHints="streetAddress"
+            android:hint="Calle / vía"
+            android:inputType="textPostalAddress" />
+
+        <ImageButton
+            android:id="@+id/btnQuitar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Quitar dirección"
+            android:src="@android:drawable/ic_menu_close_clear_cancel" />
+    </LinearLayout>
+
+    <!-- Línea 2: ciudad, código postal y etiqueta -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etCiudad"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:autofillHints="addressLocality"
+            android:hint="Ciudad"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etCodigoPostal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:autofillHints="postalCode"
+            android:hint="C. postal"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etEtiqueta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:autofillHints="none"
+            android:hint="Etiqueta"
+            android:inputType="text" />
+    </LinearLayout>
+</LinearLayout>
