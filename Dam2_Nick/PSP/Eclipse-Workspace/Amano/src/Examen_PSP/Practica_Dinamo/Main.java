@@ -1,4 +1,4 @@
-package Practica_Dinamo;
+package Examen_PSP.Practica_Dinamo;
 
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -7,9 +7,7 @@ import java.util.concurrent.Semaphore;
 public class Main {
 	
 	public static void main(String[] args) {
-		Semaphore semaforo = new Semaphore(7);
-		
-		Playa playa = new Playa(semaforo);
+		Playa playa = new Playa(7); //La playa es la Cola o Semaforo
 		
 		ExecutorService executor = Executors.newFixedThreadPool(10);
 		

@@ -1,4 +1,4 @@
-package Multihilo_IV_Restaurante;
+package Examen_PSP.Multihilo_IV_Restaurante;
 
 public class Cocinero extends Thread {
 	private String tipo;
@@ -30,7 +30,8 @@ public class Cocinero extends Thread {
 			}
 		}
 
-		añadirContador();
+		añadirContador();//Este metodo es importante que sea synchronized porque aunque sea poco probable que se cambie la variable a la vez, si pasase
+		// el programa no terminaría nunca.(Que acaben a la vez)
 		
 		if (contador == 2)
 			terminado = true;

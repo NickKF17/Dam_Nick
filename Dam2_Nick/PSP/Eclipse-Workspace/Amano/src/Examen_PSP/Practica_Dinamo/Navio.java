@@ -1,4 +1,4 @@
-package Practica_Dinamo;
+package Examen_PSP.Practica_Dinamo;
 
 public class Navio extends Thread{
 	private String tipo;
@@ -15,7 +15,7 @@ public class Navio extends Thread{
 			try {
 				Thread.sleep(400);
 				
-				this.playa.rescatar(this);
+				this.playa.rescatar(this); //Llamar a la funcion que quieres que se runee
 				
 				Thread.sleep(500);
 			} catch (InterruptedException e) {

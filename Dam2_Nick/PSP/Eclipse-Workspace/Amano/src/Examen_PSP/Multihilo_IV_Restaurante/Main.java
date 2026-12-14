@@ -1,11 +1,11 @@
-package Multihilo_IV_Restaurante;
+package Examen_PSP.Multihilo_IV_Restaurante;
 
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 public class Main {
 	
-	public static void main(String[] args) {
+	public static void main(String[] args) {//En el main solo se meten Lo que creas al FixedThreadPool
 		Restaurante r = new Restaurante();
 		
 		Cocinero c1 = new Cocinero("Hamburguesa", r);
@@ -16,7 +16,7 @@ public class Main {
 		Repartidor r3 = new Repartidor("Calabaza", r);
 		Repartidor r4 = new Repartidor("Manzana", r);
 		
-		ExecutorService executor = Executors.newFixedThreadPool(4);
+		ExecutorService executor = Executors.newFixedThreadPool(6);//
 		
 		executor.submit(c1);
 		executor.submit(c2);
