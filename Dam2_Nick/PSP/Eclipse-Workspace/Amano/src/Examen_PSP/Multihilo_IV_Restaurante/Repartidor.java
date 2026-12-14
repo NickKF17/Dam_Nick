@@ -18,7 +18,7 @@ public class Repartidor extends Thread {
 				int random = 0;
 				random = (int)(Math.random() * (600-300+1)+300);
 				
-				sleep(random);
+				sleep(random);//Un sleep nunca dentro de un synchronized
 				
 			} catch (InterruptedException e) {
 				System.out.println(e.getMessage());

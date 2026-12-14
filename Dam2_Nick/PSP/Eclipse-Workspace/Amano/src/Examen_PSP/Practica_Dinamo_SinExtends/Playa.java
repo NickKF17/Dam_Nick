@@ -1,4 +1,5 @@
-package Practica_Dinamo;
+package Examen_PSP.Practica_Dinamo_SinExtends;
+
 
 import java.util.concurrent.Semaphore;
 
