@@ -1,0 +1,5 @@
+last_name, first_name, date_of_birth, email
+Doe, John, 1982/10/08, john.doe@foobar.com
+Ann, Mary, 1975/09/11, mary.ann@foobar.com
+Lopez, Carlos, 2000/02/29, carlos.lopez@foobar.com
+Ruiz, Laura, 1990/10/25, laura.ruiz@foobar.com
