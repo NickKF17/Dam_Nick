@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ventanaConsulta</class>
+ <widget class="QWidget" name="ventanaConsulta">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>520</width><height>320</height></rect></property>
+  <property name="windowTitle"><string>Consulta de plazas</string></property>
+  <layout class="QVBoxLayout" name="layoutPrincipal">
+   <property name="leftMargin"><number>20</number></property><property name="topMargin"><number>20</number></property><property name="rightMargin"><number>20</number></property><property name="bottomMargin"><number>20</number></property>
+   <item><widget class="QLabel" name="lblTitulo"><property name="font"><font><pointsize>15</pointsize><bold>true</bold></font></property><property name="text"><string>CONSULTA DE PLAZAS</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+   <item><widget class="QLabel" name="lblAyuda"><property name="text"><string>Introduce tu nombre y el número de plazas que deseas solicitar.</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+   <item><layout class="QHBoxLayout" name="layoutNombre"><item><widget class="QLabel" name="lblNombre"><property name="text"><string>Nombre:</string></property></widget></item><item><widget class="QLineEdit" name="txtNombre"><property name="placeholderText"><string>Escribe tu nombre</string></property></widget></item></layout></item>
+   <item><layout class="QHBoxLayout" name="layoutPlazas"><item><widget class="QLabel" name="lblPlazas"><property name="text"><string>Plazas solicitadas:</string></property></widget></item><item><widget class="QSpinBox" name="spnPlazas"><property name="minimum"><number>1</number></property><property name="maximum"><number>5</number></property><property name="value"><number>1</number></property></widget></item><item><spacer name="espacioPlazas"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item></layout></item>
+   <item><widget class="QLabel" name="lblResultado"><property name="text"><string>Resultado pendiente</string></property><property name="alignment"><set>Qt::AlignCenter</set></property><property name="minimumHeight"><number>40</number></property></widget></item>
+   <item><spacer name="espacioVertical"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>30</height></size></property></spacer></item>
+   <item><layout class="QHBoxLayout" name="layoutBotones"><item><widget class="QPushButton" name="btnConsultar"><property name="text"><string>Consultar plazas</string></property></widget></item><item><widget class="QPushButton" name="btnLimpiar"><property name="text"><string>Limpiar</string></property></widget></item></layout></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

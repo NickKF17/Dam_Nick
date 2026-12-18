@@ -11,49 +11,261 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Inscripcion a talleres</string>
+   <string>Inscripción a talleres</string>
   </property>
-  <widget class="QLabel" name="lblTitulo">
-   <property name="geometry">
-    <rect>
-     <x>170</x>
-     <y>30</y>
-     <width>271</width>
-     <height>81</height>
-    </rect>
+  <layout class="QVBoxLayout" name="layoutPrincipal">
+   <property name="spacing">
+    <number>12</number>
    </property>
-   <property name="font">
-    <font>
-     <pointsize>16</pointsize>
-     <bold>true</bold>
-    </font>
+   <property name="leftMargin">
+    <number>24</number>
    </property>
-   <property name="text">
-    <string>INSCRIPCIÓN A TALLERES</string>
+   <property name="topMargin">
+    <number>22</number>
    </property>
-   <property name="textFormat">
-    <enum>Qt::TextFormat::AutoText</enum>
+   <property name="rightMargin">
+    <number>24</number>
    </property>
-   <property name="alignment">
-    <set>Qt::AlignmentFlag::AlignCenter</set>
+   <property name="bottomMargin">
+    <number>22</number>
    </property>
-  </widget>
-  <widget class="QLabel" name="lblAyuda">
-   <property name="geometry">
-    <rect>
-     <x>150</x>
-     <y>450</y>
-     <width>281</width>
-     <height>20</height>
-    </rect>
-   </property>
-   <property name="text">
-    <string>Rellena los datos y selecciona una modalidad</string>
-   </property>
-   <property name="alignment">
-    <set>Qt::AlignmentFlag::AlignCenter</set>
-   </property>
-  </widget>
+   <item>
+    <widget class="QLabel" name="lblTitulo">
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="text">
+      <string>INSCRIPCIÓN A TALLERES</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lblAyuda">
+     <property name="text">
+      <string>Rellena los datos y selecciona una modalidad</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="layoutNombre">
+     <item>
+      <widget class="QLabel" name="lblNombre">
+       <property name="text">
+        <string>Nombre completo</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLineEdit" name="txtNombre">
+       <property name="placeholderText">
+        <string>Escribe tu nombre y apellidos</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="layoutCorreo">
+     <item>
+      <widget class="QLabel" name="lblCorreo">
+       <property name="text">
+        <string>Correo electrónico</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLineEdit" name="txtCorreo">
+       <property name="toolTip">
+        <string>Introduce el correo de contacto</string>
+       </property>
+       <property name="placeholderText">
+        <string>nombre@ejemplo.com</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="lblGrupo">
+     <property name="text">
+      <string>Grupo</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QComboBox" name="cmbGrupo">
+     <item>
+      <property name="text">
+       <string>Selecciona un grupo</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>DAM</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>DAW</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>ASIR</string>
+      </property>
+     </item>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="lblModalidad">
+     <property name="text">
+      <string>Modalidad de asistencia</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QWidget" name="contenedorModalidad" native="true">
+     <layout class="QHBoxLayout" name="layoutModalidad">
+      <property name="leftMargin">
+       <number>0</number>
+      </property>
+      <property name="topMargin">
+       <number>0</number>
+      </property>
+      <property name="rightMargin">
+       <number>0</number>
+      </property>
+      <property name="bottomMargin">
+       <number>0</number>
+      </property>
+      <item>
+       <widget class="QRadioButton" name="rbPresencial">
+        <property name="text">
+         <string>Presencial</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QRadioButton" name="rbOnline">
+        <property name="text">
+         <string>En línea</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="espacioModalidad">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="layoutPlazas">
+     <item>
+      <widget class="QLabel" name="lblPlazas">
+       <property name="text">
+        <string>Número de plazas</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QSpinBox" name="spnPlazas">
+       <property name="minimum">
+        <number>1</number>
+       </property>
+       <property name="maximum">
+        <number>4</number>
+       </property>
+       <property name="value">
+        <number>1</number>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="espacioPlazas">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QCheckBox" name="chkAvisos">
+     <property name="text">
+      <string>Deseo recibir avisos</string>
+     </property>
+     <property name="checked">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QCheckBox" name="chkNormas">
+     <property name="text">
+      <string>He leído las normas de participación</string>
+     </property>
+     <property name="checked">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <spacer name="espacioVertical">
+     <property name="orientation">
+      <enum>Qt::Orientation::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>40</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="layoutBotones">
+     <item>
+      <widget class="QPushButton" name="btnEnviar">
+       <property name="text">
+        <string>Enviar solicitud</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnLimpiar">
+       <property name="text">
+        <string>Limpiar campos</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
  </widget>
  <resources/>
  <connections/>
